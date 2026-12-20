@@ -1,3 +1,5 @@
+> **🌐 Try Free in Browser (2 Free Tries):** [**Launch Live Executive Dashboard →**](https://huggingface.co/spaces/tosinoye/bethelmind-ai-b2b-suite) | **🔑 All-Access ($29/mo):** [selar.com/98i8q790p0](https://selar.com/98i8q790p0) | **🤖 5 Free Telegram Bots:** @BethelmindEmailVerifyBot • @BethelmindSeoAuditBot • @BethelmindWebToMdBot • @BethelmindSuiteBot • @BethelmindEsgEudrBot ([Channel](https://t.me/BethelmindGrowth))
+
 # B2B 5-Layer SMTP & DNS MX Lead Verifier
 
 Python pipeline for validating corporate contact lists prior to CRM upload or outbound campaigns.
